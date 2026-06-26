@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Kas Kelas SDN",
+  "description": "Aplikasi pengelolaan kas kelas mobile-first untuk SDN dengan multi-role Kepala Sekolah dan Guru Kelas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
